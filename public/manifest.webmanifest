@@ -3,7 +3,7 @@
  "short_name": "ULTRA",
  "start_url": ".",
  "display": "standalone",
- "background_color": "#FFFFFF",
+ "background_color": "#0E0E0E",
  "theme_color": "#FFFFFF",
  "icons": [
   {
